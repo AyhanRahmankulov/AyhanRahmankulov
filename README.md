@@ -25,10 +25,9 @@
 
 ### 📌 Проекты
 
-<!--
-Когда появятся репозитории, добавляй строки по шаблону:
-- 🔹 [**Название проекта**](ссылка-на-репозиторий) — что делает проект и на чём написан
--->
+- 🔹 [**Task Manager**](https://github.com/AyhanRahmankulov/task-manager) — канбан-доска задач: drag and drop между колонками, приоритеты, поиск и фильтры, сохранение в localStorage · React, TypeScript · [демо](https://ayhanrahmankulov.github.io/task-manager/)
+- 🔹 [**Weather App**](https://github.com/AyhanRahmankulov/weather-app) — погода с поиском города и прогнозом на 7 дней: REST API, debounce, обработка загрузки и ошибок · React, TypeScript · [демо](https://ayhanrahmankulov.github.io/weather-app/)
+- 🔹 [**Product Catalog**](https://github.com/AyhanRahmankulov/product-catalog) — каталог интернет-магазина: поиск, фильтры, сортировка, пагинация и корзина на Context API + useReducer · React, TypeScript · [демо](https://ayhanrahmankulov.github.io/product-catalog/)
 
 ### 🐍 Активность
 
